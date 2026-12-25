@@ -1,0 +1,120 @@
+/* ===== ՁՄԵՌԱՅԻՆ ՍԱՌՈՒՅՑ — ԳՈՒՅՆԵՐ ===== */
+:root {
+  --navy: #0b2447;       /* գիշերային կապույտ */
+  --blue: #19376d;       /* կապույտ */
+  --ice: #cfe8ff;        /* սառցե կապույտ */
+  --sky: #6ec6ff;        /* երկնագույն */
+  --snow: #f4faff;       /* ձյան սպիտակ */
+  --red: #e63946;        /* կարմիր ակցենտ */
+  --text: #0b2447;
+  --font-title: "Noto Serif Armenian", Georgia, serif;
+  --font-main: "Noto Sans Armenian", Arial, sans-serif;
+}
+body { font-family: var(--font-main); color: var(--text); background: var(--snow); line-height: 1.7; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+h1, h2, h3 { font-family: var(--font-title); line-height: 1.25; }
+.nav { position: sticky; top: 0; z-index: 100; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; padding: 14px 20px; }
+.nav a { font-size: 15px; font-weight: 600; text-decoration: none; transition: 0.3s; }
+.hero { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.tree { font-size: 80px; }
+.hero-text { max-width: 520px; margin: 14px 0 30px; font-size: 18px; }
+.btn { display: inline-block; padding: 14px 40px; font-family: var(--font-main); font-size: 17px; font-weight: 800; text-decoration: none; transition: 0.2s; }
+.section { padding: 80px 24px; text-align: center; }
+.section h2 { margin-bottom: 36px; font-size: 38px; }
+.about { display: flex; align-items: center; justify-content: center; gap: 40px; max-width: 800px; margin: 0 auto 50px; text-align: left; }
+.avatar { flex-shrink: 0; display: flex; justify-content: center; align-items: center; width: 200px; height: 200px; overflow: hidden; text-align: center; font-weight: 600; border-radius: 50%; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.about-text { font-size: 20px; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 900px; margin: 0 auto; }
+.box { padding: 24px 16px; }
+.box span, .card span { font-size: 36px; }
+.box h3 { margin: 4px 0; font-size: 18px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 900px; margin: 0 auto; }
+.card { padding: 30px 22px; }
+.card h3 { margin: 8px 0; font-size: 20px; }
+.goals { max-width: 560px; margin: 0 auto; list-style: none; text-align: left; }
+.goals li { margin-bottom: 14px; }
+.goals label { display: flex; align-items: center; gap: 14px; padding: 16px 22px; font-size: 19px; font-weight: 600; cursor: pointer; }
+.goals input { width: 22px; height: 22px; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; max-width: 900px; margin: 0 auto; }
+.polaroid { position: relative; padding: 12px 12px 16px; background: white; color: #222; transform: rotate(-2deg); transition: transform 0.3s; }
+.polaroid:nth-child(even) { transform: rotate(2deg); }
+.polaroid:hover { transform: rotate(0); }
+.photo { display: flex; justify-content: center; align-items: center; height: 220px; overflow: hidden; font-weight: 600; }
+.photo img { width: 100%; height: 100%; object-fit: cover; } /* լուսանկարը ավտոմատ լցվում է շրջանակը */
+.polaroid figcaption { margin-top: 12px; font-family: var(--font-title); font-size: 18px; }
+.greeting .big { font-family: var(--font-title); font-size: 38px; }
+.greeting .wish { max-width: 560px; margin: 16px auto 0; font-size: 20px; }
+.footer { padding: 30px 20px; text-align: center; }
+
+.nav { background: var(--navy); border-bottom: 1px solid rgba(255, 255, 255, 0.15); }
+.nav a { color: var(--ice); }
+.nav a:hover { color: var(--sky); }
+
+/* ===== HERO (ձյունոտ գիշեր) ===== */
+.hero { justify-content: center; min-height: 92vh; padding: 90px 20px; color: white;
+  background:
+    radial-gradient(2px 2px at 30px 40px, #fff, transparent),
+    radial-gradient(2px 2px at 110px 90px, #fff, transparent),
+    radial-gradient(3px 3px at 70px 140px, var(--ice), transparent),
+    linear-gradient(180deg, var(--navy), var(--blue));
+  background-size: 150px 160px, 150px 160px, 150px 160px, auto; }
+.small { font-weight: 600; letter-spacing: 5px; text-transform: uppercase; color: var(--sky); }
+.hero h1 { margin: 6px 0 14px; font-size: 66px; color: white; text-shadow: 0 0 30px rgba(110, 198, 255, 0.9); }
+.years { margin-bottom: 4px; padding: 6px 28px; font-family: var(--font-title); font-size: 28px; letter-spacing: 6px; color: var(--sky); border-top: 1px solid var(--sky); border-bottom: 1px solid var(--sky); }
+
+/* Ձնեմարդ (միակ անիմացիան) */
+.tree { animation: float 4s ease-in-out infinite; }
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-14px); }
+}
+
+.btn { color: white; background: var(--red); border-radius: 40px; box-shadow: 0 8px 24px rgba(230, 57, 70, 0.5); }
+.btn:hover { transform: translateY(-4px); }
+
+/* ===== ԲԱԺԻՆՆԵՐ ===== */
+.section h2 { color: var(--navy); }
+.section h2::after { content: "❄"; display: block; margin-top: 6px; font-size: 18px; color: var(--sky); }
+.section-ice { background: #dcefff; }
+.section-dark { color: white; background: linear-gradient(180deg, var(--navy), var(--blue)); }
+.section-dark h2 { color: var(--ice); }
+
+.avatar { color: var(--blue); background: white; border: 5px solid var(--sky); box-shadow: 0 0 30px rgba(110, 198, 255, 0.7); }
+
+.box, .card { background: white; border: 1px solid #bcdcff; border-radius: 18px; box-shadow: 0 8px 20px rgba(25, 55, 109, 0.12); transition: transform 0.3s; }
+.box:hover, .card:hover { transform: translateY(-6px); }
+.box h3, .card h3 { color: var(--blue); }
+
+/* Ապակե քարտեր մուգ ֆոնի վրա */
+.card.light { color: white; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); }
+.card.light h3 { color: var(--ice); }
+
+.goals label { background: white; border: 2px solid var(--sky); border-radius: 50px; }
+.goals input { accent-color: var(--blue); }
+
+.polaroid { box-shadow: 0 12px 30px rgba(25, 55, 109, 0.25); }
+.photo { color: var(--blue); background: var(--ice); }
+
+.greeting .big { color: var(--ice); text-shadow: 0 0 24px rgba(110, 198, 255, 0.8); }
+.footer { color: var(--ice); background: var(--navy); }
+
+/* =====================================================
+   ԱՌԱՋԱԴՐԱՆՔ 12. ԱՎԵԼԱՑՐՈՒ ԻՐ ՏԱՐՐԵՐԸ
+   - Սեփական գույները :root-ում
+   - Նոր բաժին (օր.՝ «Իմ ընկերները», «Իմ սիրած խաղերը»)
+   - Սեփական @keyframes անիմացիա
+   ===================================================== */
+
+@media (max-width: 760px) {
+  .nav { gap: 10px; }
+  .nav a { font-size: 13px; }
+  .hero h1 { font-size: 42px; }
+  .section { padding: 60px 18px; }
+  .section h2 { font-size: 28px; }
+  .about { flex-direction: column; text-align: center; }
+  .facts, .cards, .gallery { grid-template-columns: 1fr; }
+  .greeting .big { font-size: 28px; }
+}
